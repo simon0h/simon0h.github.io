@@ -251,3 +251,125 @@ ul {
     background-color: #555;
   }
 }
+
+/* Work timeline (About page) */
+.timeline {
+	background: none;
+	list-style: none;
+	margin: 30px 25% 0 25%;
+	padding: 0;
+	position: relative;
+	text-align: left;
+}
+
+.timeline::before {
+	background: #D8D2C4;
+	border-radius: 2px;
+	bottom: 28px;
+	content: "";
+	left: 27px;
+	position: absolute;
+	top: 28px;
+	width: 4px;
+}
+
+.timeline .timeline-item {
+	display: flex;
+	gap: 22px;
+	padding-bottom: 40px;
+	position: relative;
+}
+
+.timeline .timeline-item:last-child {
+	padding-bottom: 0;
+}
+
+.timeline-logo {
+	align-items: center;
+	background: white;
+	border: 3px solid #D8D2C4;
+	border-radius: 50%;
+	box-sizing: border-box;
+	display: flex;
+	flex: 0 0 58px;
+	height: 58px;
+	justify-content: center;
+	overflow: hidden;
+	position: relative;
+	z-index: 1;
+}
+
+.timeline-logo img {
+	border: none;
+	border-radius: 0;
+	display: block;
+	height: auto;
+	margin: 0;
+	max-height: 34px;
+	max-width: 44px;
+}
+
+.timeline-logo-placeholder {
+	color: #A0A0A0;
+	font-size: 1.4em;
+}
+
+.timeline-body {
+	padding-top: 4px;
+}
+
+.timeline-dates {
+	color: #DF931D;
+	font-size: 0.95em;
+}
+
+.timeline .timeline-role {
+	color: black;
+	font-size: 1.3em;
+	margin: 4px 0 2px 0;
+	width: auto;
+}
+
+.timeline-company {
+	color: #808080;
+	font-size: 1.1em;
+}
+
+.timeline-desc {
+	font-size: 1.1em;
+	line-height: 1.45;
+	margin-top: 10px;
+}
+
+@media only screen and (orientation: portrait) {
+	.timeline {
+		margin-left: 10%;
+		margin-right: 10%;
+	}
+}
+
+@media (prefers-color-scheme: dark) {
+	.timeline::before {
+		background: #555;
+	}
+
+	.timeline-logo {
+		border-color: #555;
+	}
+
+	.timeline-logo-placeholder {
+		background: #383739;
+	}
+
+	.timeline-dates {
+		color: #F0B263;
+	}
+
+	.timeline .timeline-role {
+		color: white;
+	}
+
+	.timeline-company {
+		color: #A0A0A0;
+	}
+}
