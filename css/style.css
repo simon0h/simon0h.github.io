@@ -1,6 +1,21 @@
+@font-face {
+	font-family: "Simon Display";
+	src: url("/fonts/SimonDisplay-Bold.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
 * {
 	font-family: "Arial Rounded MT Bold", Verdana, Geneva, sans-serif;
   font-color: black;
+}
+
+/* Headings use Simon Display. The "h1 *" part covers links and other
+   elements inside a heading, which the rule above would otherwise reset. */
+h1, h2, h3, h4, h5, h6,
+h1 *, h2 *, h3 *, h4 *, h5 *, h6 * {
+	font-family: "Simon Display", "Arial Rounded MT Bold", Verdana, Geneva, sans-serif;
 }
 
 a:link, a:visited, a:active {
