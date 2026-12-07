@@ -49,14 +49,6 @@ hr {
 	margin-top: 2px;
 }
 
-img {
-	border: 3px solid #555;
-	border-radius: 15%;
-	display: block;
-	margin-left: auto;
-	margin-right: auto;
-}
-
 li {
 	display: inline;
 }
