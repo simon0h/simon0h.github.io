@@ -309,11 +309,6 @@ ul {
 	max-width: 44px;
 }
 
-.timeline-logo-placeholder {
-	color: #A0A0A0;
-	font-size: 1.4em;
-}
-
 .timeline-body {
 	padding-top: 4px;
 }
@@ -355,10 +350,6 @@ ul {
 
 	.timeline-logo {
 		border-color: #555;
-	}
-
-	.timeline-logo-placeholder {
-		background: #383739;
 	}
 
 	.timeline-dates {
