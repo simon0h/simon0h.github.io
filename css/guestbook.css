@@ -1,0 +1,290 @@
+/* Guestbook page only. Everything here sits under .guestbook so it cannot
+   change the look of other pages. Colors follow css/style.css. */
+
+.guestbook .gb-form,
+.guestbook .gb-code,
+.guestbook .gb-posts,
+.guestbook .gb-more-row,
+.guestbook .gb-owner {
+	margin-left: 25%;
+	margin-right: 25%;
+}
+
+/* style.css gives every <p> wide side margins. Inside our own boxes we don't want them. */
+.guestbook .gb-posts p,
+.guestbook .gb-form p {
+	margin-left: 0;
+	margin-right: 0;
+}
+
+/* ----- Form ----- */
+
+.guestbook .gb-form label {
+	color: #A0A0A0;
+	display: block;
+	font-size: 1.15em;
+	margin-bottom: 6px;
+	margin-top: 14px;
+}
+
+.guestbook .gb-form input,
+.guestbook .gb-form textarea,
+.guestbook .gb-edit-box,
+.guestbook .gb-owner-form input {
+	background-color: white;
+	border: 2px solid #A0A0A0;
+	border-radius: 8px;
+	box-sizing: border-box;
+	color: black;
+	font-size: 1.25em;
+	padding: 10px 12px;
+	width: 100%;
+}
+
+.guestbook .gb-form textarea,
+.guestbook .gb-edit-box {
+	resize: vertical;
+}
+
+.guestbook .gb-form input:focus,
+.guestbook .gb-form textarea:focus,
+.guestbook .gb-edit-box:focus,
+.guestbook .gb-owner-form input:focus {
+	border-color: #DF931D;
+	outline: none;
+}
+
+.guestbook .gb-form-row {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin-top: 14px;
+}
+
+.guestbook .gb-form-status {
+	font-size: 1.15em;
+}
+
+.guestbook .gb-button {
+	background-color: #818181;
+	border: none;
+	border-radius: 8px;
+	color: #F0B263;
+	cursor: pointer;
+	font-size: 1.4em;
+	padding: 9px 16px;
+}
+
+.guestbook .gb-button:hover,
+.guestbook .gb-button:focus-visible {
+	background-color: #555;
+	text-decoration: underline;
+}
+
+.guestbook .gb-button:disabled {
+	cursor: default;
+	opacity: 0.6;
+}
+
+.guestbook .gb-button.gb-small {
+	font-size: 1em;
+	padding: 6px 12px;
+}
+
+/* ----- Code examples ----- */
+
+.guestbook .gb-code {
+	background-color: #fcf3d4;
+	border-radius: 8px;
+	font-size: 1.05em;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+	padding: 14px 16px;
+	white-space: pre-wrap;
+}
+
+.guestbook .gb-code,
+.guestbook .gb-code * {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.guestbook p a {
+	overflow-wrap: anywhere;
+}
+
+/* ----- Posts ----- */
+
+.guestbook .gb-note {
+	color: #A0A0A0;
+	font-size: 1.15em;
+}
+
+.guestbook .gb-posts #gb-status {
+	font-size: 1.25em;
+	overflow-wrap: anywhere;
+}
+
+.guestbook .gb-post {
+	background-color: #fcf3d4;
+	border-radius: 12px;
+	margin-bottom: 16px;
+	padding: 14px 18px;
+}
+
+.guestbook .gb-meta {
+	font-size: 1.05em;
+	margin-bottom: 8px;
+	margin-top: 0;
+	overflow-wrap: anywhere;
+}
+
+.guestbook .gb-name {
+	color: #B36F00;
+}
+
+.guestbook .gb-when {
+	color: #777;
+}
+
+.guestbook .gb-message {
+	font-size: 1.25em;
+	line-height: 1.4;
+	margin-bottom: 0;
+	margin-top: 0;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+.guestbook .gb-more-row {
+	margin-top: 20px;
+	text-align: center;
+}
+
+/* ----- Owner tools ----- */
+
+.guestbook .gb-tools,
+.guestbook .gb-editor {
+	margin-top: 12px;
+}
+
+.guestbook .gb-tools .gb-button,
+.guestbook .gb-editor .gb-button {
+	margin-right: 8px;
+}
+
+.guestbook .gb-edit-box {
+	display: block;
+	margin-bottom: 10px;
+}
+
+.guestbook .gb-owner {
+	font-size: 1em;
+	margin-top: 70px;
+	text-align: center;
+}
+
+.guestbook .gb-owner a {
+	opacity: 0.7;
+}
+
+.guestbook .gb-owner-form {
+	margin-top: 12px;
+}
+
+.guestbook .gb-owner-form input {
+	font-size: 1em;
+	max-width: 320px;
+	padding: 6px 10px;
+}
+
+.guestbook [hidden] {
+	display: none !important;
+}
+
+/* ----- Phones held upright (same switch style.css uses) ----- */
+
+@media only screen and (orientation: portrait) {
+	.guestbook .gb-form,
+	.guestbook .gb-code,
+	.guestbook .gb-posts,
+	.guestbook .gb-more-row,
+	.guestbook .gb-owner {
+		margin-left: 10%;
+		margin-right: 10%;
+	}
+
+	/* A little bigger, like the rest of the site on phones. */
+	.guestbook .gb-form label,
+	.guestbook .gb-note,
+	.guestbook .gb-meta,
+	.guestbook .gb-form-status,
+	.guestbook .gb-code {
+		font-size: 1.3em;
+	}
+
+	.guestbook .gb-form input,
+	.guestbook .gb-form textarea,
+	.guestbook .gb-edit-box,
+	.guestbook .gb-message,
+	.guestbook .gb-posts #gb-status {
+		font-size: 1.5em;
+	}
+
+	.guestbook .gb-button {
+		font-size: 1.6em;
+		padding: 14px 24px;
+	}
+
+	.guestbook .gb-button.gb-small,
+	.guestbook .gb-owner {
+		font-size: 1.3em;
+	}
+}
+
+/* ----- Dark mode ----- */
+
+@media (prefers-color-scheme: dark) {
+	.guestbook .gb-form label,
+	.guestbook .gb-note {
+		color: #C9C9C9;
+	}
+
+	.guestbook .gb-form input,
+	.guestbook .gb-form textarea,
+	.guestbook .gb-edit-box,
+	.guestbook .gb-owner-form input {
+		background-color: #1E1E1E;
+		border-color: #7C7C7C;
+		color: white;
+	}
+
+	.guestbook .gb-form input:focus,
+	.guestbook .gb-form textarea:focus,
+	.guestbook .gb-edit-box:focus,
+	.guestbook .gb-owner-form input:focus {
+		border-color: #F0B263;
+	}
+
+	.guestbook .gb-button {
+		background-color: #383739;
+	}
+
+	.guestbook .gb-button:hover,
+	.guestbook .gb-button:focus-visible {
+		background-color: #555;
+	}
+
+	.guestbook .gb-code,
+	.guestbook .gb-post {
+		background-color: #383739;
+	}
+
+	.guestbook .gb-name {
+		color: #F0B263;
+	}
+
+	.guestbook .gb-when {
+		color: #B0B0B0;
+	}
+}
