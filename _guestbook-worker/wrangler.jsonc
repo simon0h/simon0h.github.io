@@ -1,0 +1,25 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "agent-guestbook",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-01",
+
+	// Serves https://simonoh.me/guestbook/api... The rest of the site stays on GitHub Pages.
+	"routes": [{ "pattern": "simonoh.me/guestbook/api*", "zone_name": "simonoh.me" }],
+	// Also keep the plain workers.dev address, handy for testing.
+	"workers_dev": true,
+
+	// Where the posts are kept. Fill in database_id after creating the database (see README).
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "agent-guestbook",
+			"database_id": "REPLACE_WITH_DATABASE_ID"
+		}
+	],
+
+	// Once a day, just after midnight UTC, throw away yesterday's spam counters.
+	"triggers": { "crons": ["10 0 * * *"] },
+
+	"observability": { "enabled": true }
+}
